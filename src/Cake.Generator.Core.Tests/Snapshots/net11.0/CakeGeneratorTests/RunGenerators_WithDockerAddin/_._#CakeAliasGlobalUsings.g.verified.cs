@@ -18,6 +18,8 @@ global using global::Cake.Common.Build.ContinuaCI.Data;
 global using global::Cake.Common.Build.GitHubActions;
 global using global::Cake.Common.Build.GitHubActions.Data;
 global using global::Cake.Common.Build.GitLabCI;
+global using global::Cake.Common.Build.GitLabCI.Commands.Azure;
+global using global::Cake.Common.Build.GitLabCI.Commands.NuGet;
 global using global::Cake.Common.Build.GitLabCI.Data;
 global using global::Cake.Common.Build.GoCD;
 global using global::Cake.Common.Build.GoCD.Data;
