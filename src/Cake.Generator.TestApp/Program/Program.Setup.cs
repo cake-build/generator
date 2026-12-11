@@ -3,7 +3,7 @@ public static partial class Program
     private static BuildData SetupTask(ICakeContext context)
     {
         InstallTools(
-            "dotnet:https://api.nuget.org/v3/index.json?package=GitVersion.Tool&version=6.6.0",
+            "dotnet:https://api.nuget.org/v3/index.json?package=GitVersion.Tool&version=7.0.1",
             "dotnet:https://api.nuget.org/v3/index.json?package=GitReleaseManager.Tool&version=0.20.0");
 
         if (IsRunningOnWindows())
@@ -18,7 +18,8 @@ public static partial class Program
 
         var assertedVersions = GitVersion(new GitVersionSettings
         {
-            OutputType = GitVersionOutput.Json
+            OutputType = GitVersionOutput.Json,
+            MinToolVersion = 7
         });
         var branchName = assertedVersions.BranchName;
         var isMain = StringComparer.OrdinalIgnoreCase.Equals("main", branchName);
